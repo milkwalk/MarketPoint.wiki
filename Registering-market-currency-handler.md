@@ -1,5 +1,5 @@
 # How to register a market currency?
-
+You can add support for some custom currency to the market point (e.g. some special points that your players can earn).
 Firstly You will need to add MarketPoint as a dependency.
 
 Create a class in your plugin:
