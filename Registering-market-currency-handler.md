@@ -45,4 +45,7 @@ class YourCurrencyHandler implements IMarketCurrencyHandler {
 }
 ```
 
-After creating your currency handler register it with `MarketPointAPI.inst().registerCurrencyHandler(new YourCurrencyHandler(this));`
+After creating your currency handler register it with 
+```java
+MarketPointAPI.inst().registerCurrencyHandler(new YourCurrencyHandler(this));
+```
