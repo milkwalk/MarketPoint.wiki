@@ -5,7 +5,6 @@ Firstly You will need to add MarketPoint as a dependency.
 Create a class in your plugin:
 
 ```java
-
 class YourCurrencyHandler implements IMarketCurrencyHandler {
     private Plugin plugin;
     
@@ -45,3 +44,5 @@ class YourCurrencyHandler implements IMarketCurrencyHandler {
     }
 }
 ```
+
+After creating your currency handler register it with `MarketPointAPI.inst().registerCurrencyHandler(new YourCurrencyHandler(this));`
