@@ -1,8 +1,9 @@
 # How to register a market currency?
 You can add support for some custom currency to the market point (e.g. some special points that your players can earn).
-Firstly You will need to add MarketPoint as a dependency.
 
-Create a class in your plugin:
+1. You will need to add MarketPoint as a dependency.
+
+2. Create a class in your plugin:
 
 ```java
 class YourCurrencyHandler implements IMarketCurrencyHandler {
@@ -45,7 +46,7 @@ class YourCurrencyHandler implements IMarketCurrencyHandler {
 }
 ```
 
-After creating your currency handler register it with 
+3. After creating your currency handler, register it with
 ```java
 MarketPointAPI.inst().registerCurrencyHandler(new YourCurrencyHandler(this));
 ```
