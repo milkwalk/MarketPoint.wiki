@@ -46,7 +46,7 @@ class YourCurrencyHandler implements IMarketCurrencyHandler {
 }
 ```
 
-3. After creating your currency handler, register it with
+3. After creating your currency handler, register it with on start up
 ```java
 MarketPointAPI.inst().registerCurrencyHandler(new YourCurrencyHandler(this));
 ```
